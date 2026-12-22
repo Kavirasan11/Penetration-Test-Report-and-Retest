@@ -1,0 +1,23 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Sensitive / raw captures & secrets (never commit live credentials or private keys)
+*.key
+*.pem
+*.p12
+*.pfx
+*.pcap
+*.pcapng
+.env
+secrets.*
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
