@@ -1,7 +1,7 @@
 # Enterprise Penetration Testing & Vulnerability Assessment (VAPT) – Capstone Project
 
 **Organization:** SecureTech Solutions Pvt. Ltd.  
-**Prepared by:** Bharath S S — Cybersecurity Intern  
+**Prepared by:** kavirasan E — Cybersecurity Intern  
 **Classification:** Confidential – Internal Assessment  
 
 ---
@@ -90,45 +90,3 @@ Enterprise-VAPT-Capstone/
 | Web App: Access Control | BOLA / IDOR | **Pending Validation** | Two-account test methodology documented |
 | Target Crypto Configuration | Production TLS / KMS | **Pending Validation** | Awaiting target endpoint/config inspection |
 
----
-
-## Quick Start (Running Scripts Locally)
-
-### 1. Set Up Python Environment
-```bash
-python -m venv .venv
-# Windows PowerShell:
-.\.venv\Scripts\Activate.ps1
-# Linux / macOS:
-source .venv/bin/activate
-
-pip install -r requirements.txt
-```
-
-### 2. Launch the Desktop GUI Application (Recommended)
-```bash
-python main.py
-```
-All cryptography checks, Nmap XML parsing, evidence validation, module checklists, JSON/CSV/PDF report exports, and live execution logs can be run directly from the CustomTkinter dashboard.
-
-### 3. CLI Alternative (Optional)
-```bash
-python cryptography-assessment/run_all_crypto_checks.py
-python network-assessment/nmap/nmap_xml_summary.py path/to/nmap_scan.xml
-```
-
----
-
-## Uploading to GitHub
-
-```bash
-cd Enterprise-VAPT-Capstone
-git init
-git add .
-git commit -m "Initial commit: Enterprise VAPT Capstone Project"
-git branch -M main
-git remote add origin https://github.com/<your-username>/Enterprise-VAPT-Capstone.git
-git push -u origin main
-```
-
-> **Reminder:** `.gitignore` blocks `*.key`, `*.pem`, `*.pcap`, `*.pcapng`, and `.env` files so sensitive captures or secrets are never accidentally pushed.
